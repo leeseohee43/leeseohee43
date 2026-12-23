@@ -37,9 +37,9 @@ Four more manuscripts are under review.
 
 ## Projects
 
-- Future Vehicle Core Technology R&D Workforce Program (미래형자동차핵심기술R&D전문인력양성사업)
-- Digital Innovation Technologies for Safer Complex Autonomous Mobility, Digital Columbus Project (복합 자율 모빌리티 안전성 향상을 위한 디지털 혁신요소기술 개발)
-- Industry project with IPG Automotive Korea
+- [Inter-university Alliance for Future vehicular Technology](https://i4ft.yonsei.ac.kr/) (미래형자동차핵심기술R&D전문인력양성사업)
+- Development of Digital Innovative Technologies for Enhancing the Safety of Complex Autonomous Mobility, Digital Columbus Project (복합 자율 모빌리티 안전성 향상을 위한 디지털 혁신요소기술 개발)
+- IPG Automotive Korea industry project: application of LLM-based AI agents on CarMaker/VIRTO
 
 ## Awards
 
