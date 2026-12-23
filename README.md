@@ -28,7 +28,7 @@ M.S. student at Yonsei University, Seamless Trans-X Lab. I study zero-knowledge 
 
 **2026**
 
-- **ZK-EXECBIND: Verifiable Stateful Policy Compliance for Tool-Using Agents**<br>
+- **[ZK-EXECBIND: Verifiable Stateful Policy Compliance for Tool-Using Agents](https://openreview.net/forum?id=14X3nFQXtd)**<br>
   **Seohee Lee**, Shiho Kim · NeurIPS 2026 Workshop: Who Verifies the Agents?
 - **Fault Handling in Robot–Vehicle Cooperative Perception with Zero-Knowledge Packet Verification**<br>
   **Seohee Lee**, Danyung Kyung, Juhyun Yeom, Giwoong Kim, Youjeong Son, Shiho Kim · IEEE ICRAI 2026
